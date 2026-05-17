@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIAGNOSIS JANTUNG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- EKG -->
+    <div class="medical-monitor-bg">
+        <div class="monitor-grid-overlay"></div>
+        <div class="ekg-glow-pulse"></div>
+        <svg class="ekg-monitor-svg" viewBox="0 0 1400 300" preserveAspectRatio="none">
+            <path class="ekg-line ekg-glow" d="M0,150 L200,150 L220,135 L240,165 L260,150 L400,150 L420,60 L445,250 L470,130 L485,160 L500,150 L750,150 L770,135 L790,165 L810,150 L950,150 L970,60 L995,250 L1020,130 L1035,160 L1050,150 L1400,150" />
+            <path class="ekg-line ekg-core" d="M0,150 L200,150 L220,135 L240,165 L260,150 L400,150 L420,60 L445,250 L470,130 L485,160 L500,150 L750,150 L770,135 L790,165 L810,150 L950,150 L970,60 L995,250 L1020,130 L1035,160 L1050,150 L1400,150" />
+        </svg>
+    </div>
+    
+    <!-- LOVE -->
+    <div class="canvas-interaction" id="love-canvas"></div>
+
+    <!-- LOVE -->
+    <!-- Interaksi -->
+    <div class="interactive-container" id="main-container">
+        <!-- LOVE -->
+        <!-- Interaksi -->
+        <!-- judul -->
+        <div class="medical-header">
+            <div class="pulse-indicator-dot"></div>
+            <span class="panel-title">SISTEM AKSELERASI JANTUNG</span>
+        </div>
+        <!-- LOVE -->
+        <!-- Interaksi -->
+        <!-- stiker meme -->
+        <div class="meme-sticker-container">
+            <div id="meme-sticker" class="bakpao-sticker">🥺</div>
+        </div>
+        <!-- LOVE -->
+        <!-- Interaksi -->
+        <!-- ketuk -->
+        <div class="heart-wrapper" id="clickable-heart">
+            <svg viewBox="0 0 32 29.6">
+                <defs>
+                    <linearGradient id="fill-grad" x1="0%" y1="100%" x2="0%" y2="0%">
+                        <stop offset="0%" stop-color="#00b4d8" id="grad-filled" />
+                        <stop offset="0%" stop-color="transparent" id="grad-empty" />
+                    </linearGradient>
+                </defs>
+                <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+            </svg>
+            <div class="heart-percent" id="percent-display">0%</div>
+        </div>
+        <!-- LOVE -->
+        <!-- Interaksi -->
+        <!-- teks -->
+        <div class="story-text" id="story-display">Buruan ketuk untuk mengisi...</div>
+        <!-- LOVE -->
+        <!-- Interaksi -->
+        <!-- teks 2 -->
+        <div class="final-card" id="final-card">
+            <div class="card-content-wrapper" id="card-content-interaction">
+                <div class="card-status-badge">STATUS: STABIL PENUH</div>
+                <h1>Diagnosis Jantung:</h1>
+                <h1>I Love You! 💎</h1>
+                <p>Makasih ya udah mau memenuhi isi jantung (💙) ini sampai akhir.</p>
+                <p>Kamu tuh berharga buat AKU TAU NGGAK!</p>
+                <div class="medical-divider"></div>
+                <p style="font-weight: 600; color: #0077b6;">Btw, kamu mau sama-sama terus kan?</p>
+                <p>👉👈</p>
+            </div>
+            <div class="romantic-end-scene" id="romantic-end-scene">
+                <div class="beating-final-heart">💝</div>
+                <h2 class="romantic-headline">Semesta bersaksi bahwa AKU bahagia bersamamu.</h2>
+                <p class="romantic-subline">Terima kasih telah melengkapi isi jantung ini hingga utuh sempurna. 💙</p>
+            </div>
+        </div>
+        <!-- LOVE -->
+        <!-- Interaksi -->
+        <!-- tombol -->
+        <div class="action-buttons" id="action-buttons-container">
+            <button class="btn-yes" id="btn-yes">Mau dong! 🥰</button>
+            <button class="btn-no" id="btn-no">Nggak mau 😜</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
